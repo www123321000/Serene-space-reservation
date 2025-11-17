@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <title>静享空间 - 首页</title>
+        <link rel="stylesheet" href="css/style.css">
+    
+    </head>
+<body>
+    <div class="container">
+        <!-- 顶部标题 -->
+        <div class="header-title">
+            <h1>静享空间</h1>
+        </div>
+        
+        <!-- 顶部轮播区域 -->
+        <div class="banner">
+            <div class="swiper-container">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide"><img src="images/banner1.jpg" alt="静享空间宣传图1"></div>
+                    <div class="swiper-slide"><img src="images/banner2.jpg" alt="静享空间宣传图2"></div>
+                    <div class="swiper-slide"><img src="images/banner3.jpg" alt="静享空间宣传图3"></div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+
+        <!-- 功能按钮区 -->
+        <div class="function-buttons centered">
+            <button class="function-btn" onclick="location.href='seat-booking.html'">
+                 <img class="btn-icon" src="icon/订阅_rss.svg" alt="座位预约">
+                  座位预约
+              </button>
+              <button class="function-btn" onclick="location.href='booking-record.html'">
+                 <img class="btn-icon" src="icon/历史记录_history.svg" alt="预约记录">
+                  预约记录
+              </button>
+        </div>
+
+        <!-- 静音舱列表区 -->
+        <div class="cabin-list">
+            <h2>静音舱</h2>
+            <div class="cabin-grid">
+                <div class="cabin-card" onclick="location.href='select-time.html?id=cabin001'">
+                    <div class="cabin-image">
+                        <img src="images/cabin1.jpg" alt="图书馆静音舱101">
+                    </div>
+                    <div class="cabin-info">
+                        <h3>图书馆静音舱101</h3>
+                        <p>可容纳人数：1</p>
+                        <p class="price">4元/小时起</p>
+                    </div>
+                </div>
+                
+                <div class="cabin-card" onclick="location.href='select-time.html?id=cabin002'">
+                    <div class="cabin-image">
+                        <img src="images/cabin2.jpg" alt="图书馆静音舱102">
+                    </div>
+                    <div class="cabin-info">
+                        <h3>图书馆静音舱102</h3>
+                        <p>可容纳人数：2</p>
+                        <p class="price">7元/小时起</p>
+                    </div>
+                </div>
+                
+                <div class="cabin-card" onclick="location.href='select-time.html?id=cabin003'">
+                    <div class="cabin-image">
+                        <img src="images/cabin3.jpg" alt="图书馆静音舱201">
+                    </div>
+                    <div class="cabin-info">
+                        <h3>图书馆静音舱201</h3>
+                        <p>可容纳人数：1</p>
+                        <p class="price">4元/小时起</p>
+                    </div>
+                </div>
+                
+                <div class="cabin-card" onclick="location.href='select-time.html?id=cabin004'">
+                    <div class="cabin-image">
+                        <img src="images/cabin4.jpg" alt="图书馆静音舱202">
+                    </div>
+                    <div class="cabin-info">
+                        <h3>图书馆静音舱202</h3>
+                        <p>可容纳人数：1</p>
+                        <p class="price">4元/小时起</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航栏 -->
+    <footer class="footer">
+        <div class="nav-item active" onclick="location.href='index.html'">
+        <img class="nav-icon" src="icon/首页_home.svg" alt="首页">
+        <span class="nav-text">首页</span>
+    </div>
+    <div class="nav-item" onclick="location.href='myinfo.html'">
+        <img class="nav-icon" src="icon/我的_me.svg" alt="我的">
+        <span class="nav-text">我的</span>
+    </div>
+    </footer>
+
+    <script src="js/common.js"></script>
+    <script src="js/index.js"></script>
+</body>
+</html>

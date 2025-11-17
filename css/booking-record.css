@@ -1,0 +1,115 @@
+/* 预约记录页样式 */
+.booking-list {
+    padding-bottom: 20px;
+}
+
+.booking-item {
+    background-color: #fff;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.booking-item-header {
+    display: flex;
+    padding: 15px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.booking-item-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 6px;
+    overflow: hidden;
+    margin-right: 15px;
+}
+
+.booking-item-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.booking-item-info {
+    flex: 1;
+}
+
+.booking-item-name {
+    font-size: 16px;
+    font-weight: 500;
+    margin-bottom: 5px;
+}
+
+.booking-item-date {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.booking-item-price {
+    font-size: 16px;
+    color: #ff4d4f;
+    font-weight: 600;
+}
+
+.booking-item-actions {
+    display: flex;
+    justify-content: flex-end;
+    padding: 10px 15px;
+    gap: 10px;
+}
+
+.edit-btn,
+.cancel-btn {
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.edit-btn {
+    background-color: #f0f0f0;
+    color: #333;
+}
+
+.edit-btn:active {
+    background-color: #e0e0e0;
+}
+
+.cancel-btn {
+    background-color: #ff4d4f;
+    color: #fff;
+}
+
+.cancel-btn:active {
+    background-color: #ff7875;
+}
+
+/* 空状态样式 */
+.empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.empty-icon {
+    font-size: 60px;
+    margin-bottom: 20px;
+    opacity: 0.5;
+}
+
+.empty-state p {
+    font-size: 16px;
+    color: #999;
+    margin-bottom: 20px;
+}
+
+.empty-state .btn {
+    padding: 10px 30px;
+}

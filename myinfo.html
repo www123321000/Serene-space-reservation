@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>静享空间 - 我的</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/myinfo.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 顶部标题 -->
+        <div class="header-title">
+            <h1>静享空间</h1>
+        </div>
+        
+        <!-- 用户信息区 -->
+        <div class="user-info-section">
+            <div id="userAvatar" class="user-avatar">
+                <div class="avatar-placeholder">👤</div>
+            </div>
+            <div class="user-details">
+                <div id="userName" class="user-name">游客</div>
+                <div id="userId" class="user-id">ID：未登录</div>
+            </div>
+        </div>
+        
+        <!-- 会员状态 -->
+        <div id="memberStatus" class="member-status">
+            <div class="status-icon">🎫</div>
+            <div class="status-text">普通用户</div>
+        </div>
+        
+        <!-- 功能入口区 -->
+        <div class="function-section">
+            <div class="function-item" onclick="location.href='booking-record.html'">
+                <img class="function-icon" src="icon/历史记录_history.svg" alt="预约记录">
+                <div class="function-text">预约记录</div>
+                <div class="function-arrow">›</div>
+            </div>
+            <div class="function-item" onclick="location.href='monthly-card.html'">
+                <img class="function-icon" src="icon/订阅_rss.svg" alt="月卡订购">
+                <div class="function-text">月卡订购</div>
+                <div class="function-arrow">›</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部导航栏 -->
+    <footer class="footer">
+        <div class="nav-item" onclick="location.href='index.html'">
+            <img class="nav-icon" src="icon/首页_home.svg" alt="首页">
+            <span class="nav-text">首页</span>
+        </div>
+        <div class="nav-item active" onclick="location.href='myinfo.html'">
+            <img class="nav-icon" src="icon/我的_me.svg" alt="我的">
+            <span class="nav-text">我的</span>
+        </div>
+    </footer>
+
+    <!-- 注册弹窗 -->
+    <div id="registerModal" class="register-modal">
+        <div class="register-content">
+            <h3>注册新用户</h3>
+            <div class="form-group">
+                <label for="nickname">昵称</label>
+                <input type="text" id="nickname" placeholder="请输入昵称">
+            </div>
+            <div class="form-actions">
+                <button class="btn function-btn" onclick="closeRegisterModal()">取消</button>
+                <button class="btn function-btn" onclick="submitRegister()">确定</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/myinfo.js"></script>
+    <script src="js/common.js"></script>
+</body>
+</html>

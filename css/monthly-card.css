@@ -1,0 +1,177 @@
+/* 月卡订购页样式 */
+
+/* 会员卡展示区 */
+.card-display {
+    padding: 20px;
+}
+
+.card-content {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 16px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+    box-shadow: 0 8px 32px rgba(102, 126, 234, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.card-content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 8px;
+    background: linear-gradient(90deg, #ff9a9e 0%, #fad0c4 100%);
+}
+
+.card-header {
+    margin-bottom: 20px;
+}
+
+.card-title {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 5px 0;
+}
+
+.card-subtitle {
+    font-size: 14px;
+    opacity: 0.9;
+    margin: 0;
+}
+
+.card-body {
+    margin-bottom: 20px;
+}
+
+.card-icon {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.card-price {
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.card-period {
+    font-size: 16px;
+    font-weight: normal;
+    opacity: 0.8;
+}
+
+.card-footer {
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+/* 权益说明区 */
+.benefits-section {
+    padding: 0 20px 20px;
+}
+
+.section-title {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.benefits-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.benefit-item {
+    display: flex;
+    align-items: center;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.benefit-icon {
+    font-size: 18px;
+    margin-right: 12px;
+    color: #52c41a;
+}
+
+.benefit-text {
+    font-size: 15px;
+    color: #333;
+}
+
+/* 购买按钮区域 */
+.purchase-section {
+    padding: 0 20px 40px;
+}
+
+.btn-large {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* 购买成功弹窗 */
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background-color: white;
+    border-radius: 12px;
+    padding: 30px;
+    margin: 20px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    min-width: 280px;
+}
+
+.modal-icon {
+    font-size: 64px;
+    margin-bottom: 15px;
+}
+
+.modal-content h3 {
+    font-size: 20px;
+    margin: 0 0 10px 0;
+    color: #333;
+}
+
+.modal-content p {
+    font-size: 16px;
+    color: #666;
+    margin: 0 0 20px 0;
+}
+
+.modal-content .btn {
+    width: 100%;
+    padding: 12px;
+}
+
+/* 响应式调整 */
+@media (min-width: 768px) {
+    .card-display {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+    
+    .purchase-section {
+        max-width: 400px;
+        margin: 0 auto;
+    }
+}

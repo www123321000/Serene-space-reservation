@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>静享空间 - 预约记录</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/booking-record.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 页面标题栏 -->
+        <div class="header">
+            <div class="header-back" onclick="goBack()">‹</div>
+            <div class="header-title">预约记录</div>
+            <div class="header-placeholder"></div>
+        </div>
+
+        <!-- 预约记录列表 -->
+        <div class="booking-list" id="bookingList">
+            <!-- 预约记录将通过JavaScript动态生成 -->
+            <div class="empty-state" id="emptyState">
+                <div class="empty-icon">📝</div>
+                <p>暂无预约记录</p>
+                <button class="btn btn-primary" onclick="location.href='seat-booking.html'">去预约</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/booking-record.js"></script>
+</body>
+</html>

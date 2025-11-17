@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>静享空间 - 选择时间</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/select-time.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 页面标题栏 -->
+        <div class="header">
+            <div class="header-back" onclick="goBack()">‹</div>
+            <div class="header-title">选择时间</div>
+            <div class="header-placeholder"></div>
+        </div>
+
+        <!-- 静音舱信息 -->
+        <div class="cabin-detail">
+            <div class="cabin-detail-image">
+                <img id="cabinImage" src="images/cabin1.jpg" alt="静音舱">
+            </div>
+            <div class="cabin-detail-info">
+                <h3 id="cabinName">图书馆静音舱101</h3>
+                <p id="cabinCapacity">可容纳人数：1</p>
+                <p id="cabinPrice">5元/小时</p>
+            </div>
+        </div>
+
+        <!-- 日期选择 -->
+        <div class="date-selector">
+            <div class="date-tab active" data-date="today">今天</div>
+            <div class="date-tab" data-date="tomorrow">明天</div>
+            <div class="date-tab" data-date="dayafter">后天</div>
+        </div>
+
+        <!-- 价格图例 -->
+        <div class="price-legend">
+            <h4>价格说明</h4>
+            <div class="legend-items">
+                <div class="legend-item">
+                    <span class="legend-color regular-price"></span>
+                    <span>常规时段：<span id="regularPriceText">4元/小时</span></span>
+                </div>
+                <div class="legend-item">
+                    <span class="legend-color peak-price"></span>
+                    <span>高峰时段(18:00-22:00)：<span id="peakPriceText">6元/小时</span></span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 时间轴 -->
+        <div class="time-slot-container">
+            <h4>可用时间段</h4>
+            <div class="time-slots" id="timeSlots">
+                <!-- 时间段将通过JavaScript动态生成 -->
+            </div>
+        </div>
+
+        <!-- 费用计算 -->
+        <div class="price-calculator">
+            <div class="price-info">
+                <span>费用：</span>
+                <span id="totalPrice" class="price-amount">0元</span>
+            </div>
+            <button class="btn btn-primary confirm-btn" onclick="confirmBooking()">确认预约</button>
+        </div>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/select-time.js"></script>
+</body>
+</html>

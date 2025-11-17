@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>静享空间 - 座位预约</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/seat-booking.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 页面标题栏 -->
+        <div class="header">
+            <div class="header-back" onclick="goBack()">‹</div>
+            <div class="header-title">座位预约</div>
+            <div class="header-placeholder"></div>
+        </div>
+
+        <!-- 静音舱列表 -->
+        <div class="cabin-list-container">
+            <div class="cabin-item" onclick="location.href='select-time.html?id=cabin001'">
+                <div class="cabin-item-image">
+                    <img src="images/cabin1.jpg" alt="图书馆静音舱101">
+                </div>
+                <div class="cabin-item-info">
+                    <h3 class="cabin-item-name">图书馆静音舱101</h3>
+                    <p class="cabin-item-capacity">可容纳人数：1</p>
+                    <p class="cabin-item-price">4元/小时起</p>
+                </div>
+                <div class="cabin-item-arrow">›</div>
+            </div>
+
+            <div class="cabin-item" onclick="location.href='select-time.html?id=cabin002'">
+                <div class="cabin-item-image">
+                    <img src="images/cabin2.jpg" alt="图书馆静音舱102">
+                </div>
+                <div class="cabin-item-info">
+                    <h3 class="cabin-item-name">图书馆静音舱102</h3>
+                    <p class="cabin-item-capacity">可容纳人数：2</p>
+                    <p class="cabin-item-price">7元/小时起</p>
+                </div>
+                <div class="cabin-item-arrow">›</div>
+            </div>
+
+            <div class="cabin-item" onclick="location.href='select-time.html?id=cabin003'">
+                <div class="cabin-item-image">
+                    <img src="images/cabin3.jpg" alt="图书馆静音舱201">
+                </div>
+                <div class="cabin-item-info">
+                    <h3 class="cabin-item-name">图书馆静音舱201</h3>
+                    <p class="cabin-item-capacity">可容纳人数：1</p>
+                    <p class="cabin-item-price">4元/小时起</p>
+                </div>
+                <div class="cabin-item-arrow">›</div>
+            </div>
+
+            <div class="cabin-item" onclick="location.href='select-time.html?id=cabin004'">
+                <div class="cabin-item-image">
+                    <img src="images/cabin4.jpg" alt="图书馆静音舱202">
+                </div>
+                <div class="cabin-item-info">
+                    <h3 class="cabin-item-name">图书馆静音舱202</h3>
+                    <p class="cabin-item-capacity">可容纳人数：1</p>
+                    <p class="cabin-item-price">4元/小时起</p>
+                </div>
+                <div class="cabin-item-arrow">›</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/seat-booking.js"></script>
+</body>
+</html>

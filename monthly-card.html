@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>静享空间 - 月卡订购</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/monthly-card.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 页面标题栏 -->
+        <div class="header">
+            <div class="header-back" onclick="goBack()">‹</div>
+            <div class="header-title">月卡订购</div>
+            <div class="header-placeholder"></div>
+        </div>
+
+        <!-- 会员卡展示区 -->
+        <div class="card-display">
+            <div class="card-content">
+                <div class="card-header">
+                    <h2 class="card-title">静享空间会员月卡</h2>
+                    <p class="card-subtitle">尊享无限使用特权</p>
+                </div>
+                <div class="card-body">
+                    <div class="card-icon">🎫</div>
+                    <div class="card-price">¥99<span class="card-period">/月</span></div>
+                </div>
+                <div class="card-footer">
+                    <span class="validity">有效期：30天</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- 权益说明区 -->
+        <div class="benefits-section">
+            <h3 class="section-title">会员权益</h3>
+            <ul class="benefits-list">
+                <li class="benefit-item">
+                    <span class="benefit-icon">✅</span>
+                    <span class="benefit-text">无限次使用静音舱</span>
+                </li>
+                <li class="benefit-item">
+                    <span class="benefit-icon">✅</span>
+                    <span class="benefit-text">单次预约最多4小时</span>
+                </li>
+                <li class="benefit-item">
+                    <span class="benefit-icon">✅</span>
+                    <span class="benefit-text">会员专属客服支持</span>
+                </li>
+                <li class="benefit-item">
+                    <span class="benefit-icon">✅</span>
+                    <span class="benefit-text">提前24小时预约特权</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- 购买按钮 -->
+        <div class="purchase-section">
+            <button class="btn btn-primary btn-large" id="buyButton" onclick="purchaseMonthlyCard()">99元包月</button>
+        </div>
+    </div>
+
+    <!-- 购买成功弹窗 -->
+    <div class="modal" id="successModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-icon">🎉</div>
+            <h3>购买成功</h3>
+            <p>您已成功开通会员月卡！</p>
+            <button class="btn btn-primary" onclick="closeSuccessModal()">确定</button>
+        </div>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/monthly-card.js"></script>
+</body>
+</html>
